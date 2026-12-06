@@ -1,12 +1,10 @@
-## Lab Activity 2A: Laboratory Discussion
+## Lab Activity 3: Laboratory Discussion
 ## Martirez Francis Ivan A.
 ## INF247
 ### Discussion
 
-In this laboratory activity, I managed to create the posts and notifications efficiently by using reusable widgets and providing different values for each post and notification. For the news feed, I added 10 posts with different content, dates, number of likes, and images or placeholders. For the notification screen, I added 20 notifications and used a scrollable list so users could view all notifications easily.
+In this laboratory activity, I integrated reusable widgets into different screens of my Flutter application. I used the PostCard widget to display posts in both the News Feed and Profile screens. I also used the CustomButton widget for the Follow and Message buttons and the CustomInformation widget to display information in the About tab. For the notification screen, I updated the Notification widget to support profile images.
 
-I accomplished the enhancements by modifying the existing Flutter files and maintaining the structure of the application. I implemented dynamic posts, changed the AppBar title depending on the selected navigation page, added more BottomNavigationBar items, changed the application name to MartiSocial, and updated the color palette in the constants file.
+One of the challenges I encountered was handling different types of images, such as asset images and network images. I addressed this by creating a method that checks the image path and uses the appropriate image provider. I also added fallback icons for empty image values to prevent missing images from affecting the layout. Another challenge was making the widgets reusable across different screens while maintaining their appearance. I addressed this by using separate widgets with customizable parameters.
 
-One of the challenges I encountered was making sure the icons were visible after changing the color palette. Some icons blended with the background because of their colors. I addressed this by adjusting the icon colors and using colors with better contrast. I also encountered challenges in organizing the posts and notifications, which I addressed by using reusable widgets and ListView to make the content easier to manage and scroll through.
-
-Overall, this activity helped me understand how to use Flutter widgets, reusable components, navigation, dynamic content, and color constants. It also improved my ability to troubleshoot errors and modify an existing application based on the required enhancements.
+Overall, this activity helped me understand how reusable widgets make Flutter applications more organized and easier to maintain. I also learned how to integrate existing widgets into different screens instead of creating the same components repeatedly.
